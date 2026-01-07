@@ -6,7 +6,7 @@ The aim of this wiki is to give understanding about the project in more detailed
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents
 1. [Overview](#overview)
 2. [Getting Started](#getting-started)
 3. [Core Features](#core-features)
@@ -20,7 +20,7 @@ The aim of this wiki is to give understanding about the project in more detailed
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 ### What is ThreatSight?
 ThreatSight is an **intelligent network security scanner** that combines Nmap's powerful scanning capabilities with automated analysis and risk assessment. It transforms raw network scan data into actionable security insights.
@@ -33,14 +33,14 @@ While Nmap provides excellent network discovery, ThreatSight adds:
 - **Multi-threaded efficiency**
 
 ### Target Audience
-- 🏢 **Security Analysts**: Quick network assessments
-- 🔐 **Penetration Testers**: Reconnaissance automation
-- ☁️ **DevOps Teams**: Pre-deployment security checks
-- 🎓 **Cybersecurity Students**: Learning tool for network scanning
+-  **Security Analysts**: Quick network assessments
+-  **Penetration Testers**: Reconnaissance automation
+-  **DevOps Teams**: Pre-deployment security checks
+-  **Cybersecurity Students**: Learning tool for network scanning
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### System Requirements
 - Python 3.8+
@@ -89,7 +89,7 @@ python3 threat_sight.py --targets hosts.txt
 
 ---
 
-## 🔧 Core Features
+## Core Features
 
 ### 1. Multi-Protocol Scanning
 | Scan Type | Command | Use Case |
@@ -134,7 +134,7 @@ Port 80/tcp open http
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### Project Structure
 ```
@@ -231,7 +231,7 @@ python3 threat_sight.py --output html --report report.html
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 ### How to Contribute
 1. Fork the repository
@@ -268,7 +268,7 @@ pytest tests/
 
 ---
 
-## ⚖️ Security & Ethics
+## Security & Ethics
 
 ### Legal Considerations
 Using ThreatSight responsibly:
@@ -358,8 +358,7 @@ python3 threat_sight.py --timeout 30  # 30 seconds per host
 
 ---
 
-## 🔧 Troubleshooting
-
+##  Troubleshooting
 ### Common Issues
 
 #### Issue: "Nmap not found"
