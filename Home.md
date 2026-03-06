@@ -273,13 +273,13 @@ pytest tests/
 ### Legal Considerations
 Using ThreatSight responsibly:
 
-#### ✅ Allowed Uses
+####  Allowed Uses
 - Scanning your own networks
 - Authorized penetration testing
 - Educational environments (with supervision)
 - Security research (with permission)
 
-#### ❌ Prohibited Uses
+####  Prohibited Uses
 - Scanning networks you don't own
 - Violating terms of service
 - Disrupting services
